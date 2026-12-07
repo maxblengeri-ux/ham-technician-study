@@ -1,0 +1,1 @@
+2026-12-07 #5: Practice: send CQ in Morse five times, then decode it back.
