@@ -1,0 +1,1 @@
+2026-12-07 #2: Repeaters let handhelds reach far past line of sight.
