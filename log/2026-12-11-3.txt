@@ -1,1 +1,0 @@
-2026-12-11 #3: Wavelength in meters is about 300 divided by MHz.
