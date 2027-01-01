@@ -1,1 +1,0 @@
-2026-12-10 #1: Reminder: V = I x R. Check units before doing the math.
